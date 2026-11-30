@@ -13,7 +13,4 @@
 - **Twitter**: [www.x.com/alirad](https://www.x.com/alirad)
 - **Blog/Website**: [www.alirad.space](https://www.alirad.space)
 
-<br> 
-<p align="center">
-  <img src="sleepy_coder.jpg" width="40%" />
-</p>
+
