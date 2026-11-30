@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,Menlo,monospace" width="994px" height="546px" font-size="15px">
+<style>@font-face{src:local('Consolas'),local('Consolas Bold');font-family:'ConsolasFallback';font-display:swap;-webkit-size-adjust:109%;size-adjust:109%;}.text{fill:#c9d1d9}.key{fill:#ffa657}.value{fill:#a5d6ff}.dots{fill:#616e7f}.art{fill:#c9d1d9}.add{fill:#3fb950}.head{fill:#ffa657}text,tspan{white-space:pre}</style>
+<rect width="994px" height="546px" fill="#161b22" rx="15"/>
+<text x="18" y="32" class="art">
+<tspan x="18" y="32"></tspan>
+<tspan x="18" y="52">           .. :jj: ,;;;,.</tspan>
+<tspan x="18" y="72">        ,+j**jx%X%*j%xX%j=;,</tspan>
+<tspan x="18" y="92">      ;jj%%+~x%j+j*~=jxjx*+*+.</tspan>
+<tspan x="18" y="112">    .*%%jj%jjxxxxjjjj**j%%j+~:;,</tspan>
+<tspan x="18" y="132">    :%XXjj+~;;::~;;~~;;=+*xx+~=j~</tspan>
+<tspan x="18" y="152">     *X*~;::,,.....,,,,::;~+%*j%X*</tspan>
+<tspan x="18" y="172">     =j:,...,.....,,,,:::;~=Xx+jx;</tspan>
+<tspan x="18" y="192">     ++:;==;;:,:;=*xj*++**+=j*~=j~</tspan>
+<tspan x="18" y="212">     ;~;;;=+=~;;**+~;;=+*xj*+*+==~</tspan>
+<tspan x="18" y="232">       ,;~==~=,:=:;=~~=+==*=;=%j*+</tspan>
+<tspan x="18" y="252">       .,:,.,,.,;::,...,,::;;~jk%+;</tspan>
+<tspan x="18" y="272">      ...,,,..,;~~~=~;:::::~=+%%x=,</tspan>
+<tspan x="18" y="292">       ..,::;=~*jxj=~==~~~~==*X%:.</tspan>
+<tspan x="18" y="312">       ..,,,,,;~===+*x+++==++*+:</tspan>
+<tspan x="18" y="332">       ..,;;:::;~~~=+*+=+*+++=.</tspan>
+<tspan x="18" y="352">        ....,:=*jj*+=~=+***+*,</tspan>
+<tspan x="18" y="372">         .,.,,::;;;;;~+*j*jj+.</tspan>
+<tspan x="18" y="392">        ,:,,,,:;;=++*jjxxxj*~</tspan>
+<tspan x="18" y="412">    .:~=X:.,:;=**jxx%%%xjj*+==~,</tspan>
+<tspan x="18" y="432">~=+jx%x*%*,,,,::;=*jxxjj*++===j==::,,.</tspan>
+<tspan x="18" y="452">%xx%XXXx%%j+;,,:::;;=+++===~=j+~*+~:*%X%x*=;</tspan>
+<tspan x="18" y="472">%%xx%XXX%kX%j=;:::::;;;~~==jx+=j%j=~jkkXX%XX</tspan>
+<tspan x="18" y="492">%%xxXXkX%XkXXj+jjj**+=+*x%x*+=j%k%**XkkXX%XX</tspan>
+<tspan x="18" y="512">%%x%%XXX%%XkXXx++%kkXXXX%j++*%XXkk%kkkXX%%%X</tspan>
+</text>
+<text x="432.0" y="32" fill="#c9d1d9">
+<tspan x="432.0" y="32"><tspan class="head">ali@rad </tspan><tspan class="dots">————————————————————————————————————————————————————</tspan></tspan>
+<tspan x="432.0" y="52"><tspan class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="text">:</tspan><tspan class="dots"> ............................ </tspan><tspan class="value">Physicist -&gt; AI Scientist</tspan></tspan>
+<tspan x="432.0" y="72"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">:</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">12 years, 4 months, 28 days</tspan></tspan>
+<tspan x="432.0" y="92"><tspan class="dots">. </tspan><tspan class="key">Host</tspan><tspan class="text">:</tspan><tspan class="dots"> .................................. </tspan><tspan class="value">San Francisco, CA</tspan></tspan>
+<tspan x="432.0" y="112"><tspan class="dots">. </tspan><tspan class="key">Kernel</tspan><tspan class="text">:</tspan><tspan class="dots"> ............. </tspan><tspan class="value">Classical &amp; Quantum Machine Learning</tspan></tspan>
+<tspan x="432.0" y="132"><tspan class="dots">. </tspan><tspan class="key">Focus</tspan><tspan class="text">:</tspan><tspan class="dots"> .......................... </tspan><tspan class="value">LLMs, RL &amp; post-training</tspan></tspan>
+<tspan x="432.0" y="152"><tspan class="text"></tspan></tspan>
+<tspan x="432.0" y="172"><tspan class="dots">. </tspan><tspan class="key">Languages.Programming</tspan><tspan class="text">:</tspan><tspan class="dots"> ............ </tspan><tspan class="value">Python, C++, MATLAB, R</tspan></tspan>
+<tspan x="432.0" y="192"><tspan class="dots">. </tspan><tspan class="key">Languages.ML</tspan><tspan class="text">:</tspan><tspan class="dots"> ............... </tspan><tspan class="value">PyTorch, JAX, TensorFlow, HF</tspan></tspan>
+<tspan x="432.0" y="212"><tspan class="dots">. </tspan><tspan class="key">Languages.Quantum</tspan><tspan class="text">:</tspan><tspan class="dots"> ................ </tspan><tspan class="value">Qiskit, PennyLane, TFQ</tspan></tspan>
+<tspan x="432.0" y="232"><tspan class="dots">. </tspan><tspan class="key">Languages.Math</tspan><tspan class="text">:</tspan><tspan class="dots"> ....................... </tspan><tspan class="value">Mathematica, LaTeX</tspan></tspan>
+<tspan x="432.0" y="252"><tspan class="text"></tspan></tspan>
+<tspan x="432.0" y="272"><tspan class="dots">. </tspan><tspan class="key">Hobbies.Sky</tspan><tspan class="text">:</tspan><tspan class="dots"> ............... </tspan><tspan class="value">Nightscape &amp; astrophotography</tspan></tspan>
+<tspan x="432.0" y="292"><tspan class="dots">. </tspan><tspan class="key">Hobbies.Cat</tspan><tspan class="text">:</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Assisting Sleepy Coder</tspan></tspan>
+<tspan x="432.0" y="312"><tspan class="text"></tspan></tspan>
+<tspan x="432.0" y="332"><tspan class="head">- Contact </tspan><tspan class="dots">——————————————————————————————————————————————————</tspan></tspan>
+<tspan x="432.0" y="352"><tspan class="dots">. </tspan><tspan class="key">Website</tspan><tspan class="text">:</tspan><tspan class="dots"> .................................... </tspan><tspan class="value">alirad.space</tspan></tspan>
+<tspan x="432.0" y="372"><tspan class="dots">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="text">:</tspan><tspan class="dots"> ........................................ </tspan><tspan class="value">alierad</tspan></tspan>
+<tspan x="432.0" y="392"><tspan class="dots">. </tspan><tspan class="key">X</tspan><tspan class="text">:</tspan><tspan class="dots"> ................................................ </tspan><tspan class="value">alirad</tspan></tspan>
+<tspan x="432.0" y="412"><tspan class="text"></tspan></tspan>
+<tspan x="432.0" y="432"><tspan class="head">- GitHub Stats </tspan><tspan class="dots">—————————————————————————————————————————————</tspan></tspan>
+<tspan x="432.0" y="452"><tspan class="dots">. </tspan><tspan class="key">Repos</tspan><tspan class="text">:</tspan><tspan class="dots"> ....... </tspan><tspan class="value">50 {Contributed: 1}</tspan><tspan class="text"> | </tspan><tspan class="key">Stars</tspan><tspan class="text">:</tspan><tspan class="dots"> ........... </tspan><tspan class="value">7</tspan></tspan>
+<tspan x="432.0" y="472"><tspan class="dots">. </tspan><tspan class="key">Commits</tspan><tspan class="text">:</tspan><tspan class="dots"> ..................... </tspan><tspan class="value">376</tspan><tspan class="text"> | </tspan><tspan class="key">Followers</tspan><tspan class="text">:</tspan><tspan class="dots"> ...... </tspan><tspan class="value">12</tspan></tspan>
+<tspan x="432.0" y="492"><tspan class="dots">. </tspan><tspan class="key">Contributions this year</tspan><tspan class="text">:</tspan><tspan class="dots"> .............................. </tspan><tspan class="value">99</tspan></tspan>
+</text></svg>

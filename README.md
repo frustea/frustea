@@ -1,4 +1,9 @@
-
+<a href="https://github.com/frustea">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+    <img alt="Ali Rad's GitHub profile card" src="light_mode.svg">
+  </picture>
+</a>
 
 # 👋 Hi there, I'm Ali!
 
